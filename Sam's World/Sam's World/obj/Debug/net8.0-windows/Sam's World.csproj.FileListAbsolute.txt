@@ -1,0 +1,20 @@
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\bin\Debug\net8.0-windows\Sam's World.exe
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\bin\Debug\net8.0-windows\Sam's World.deps.json
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\bin\Debug\net8.0-windows\Sam's World.runtimeconfig.json
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\bin\Debug\net8.0-windows\Sam's World.dll
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\bin\Debug\net8.0-windows\Sam's World.pdb
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World_MarkupCompile.cache
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World_MarkupCompile.lref
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.g.resources
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.AssemblyInfoInputs.cache
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.AssemblyInfo.cs
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.csproj.CoreCompileInputs.cache
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.dll
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\refint\Sam's World.dll
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.pdb
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\Sam's World.genruntimeconfig.cache
+C:\Users\xavie\OneDrive\Desktop\RPG Game\Sam's World\Sam's World\obj\Debug\net8.0-windows\ref\Sam's World.dll
